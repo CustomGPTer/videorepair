@@ -12,6 +12,18 @@
 
 Video Repair fixes damaged and unplayable videos on the phone: interrupted MP4 and MOV recordings, broken indexes, missing tracks and timing faults, with quick, deep and reference repair. Your originals are untouched. No internet permission.
 
+### Repair methods
+
+- **Automatic:** Analyses damage and tries the right fixes in order.
+- **Reference repair:** Uses a healthy clip from the same camera.
+- **Remux and convert:** Into a compatible container.
+
+### Recovery
+
+- **Audio:** Recover sound as M4A.
+- **Frames:** Save readable frames as images.
+- **Batch:** Repair several files in one go.
+
 ## Download the Video Repair APK
 
 - **Official download:** [torusapps.com/videorepair](https://torusapps.com/videorepair/), with the app's screens, release notes and privacy X-ray.
