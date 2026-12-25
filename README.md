@@ -23,6 +23,7 @@ Video Repair fixes damaged and unplayable videos on the phone: interrupted MP4 a
 - **Audio:** Recover sound as M4A.
 - **Frames:** Save readable frames as images.
 - **Batch:** Repair several files in one go.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the Video Repair APK
 
